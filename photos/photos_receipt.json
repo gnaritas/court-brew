@@ -1,0 +1,50 @@
+{
+ "slug": "court-brew",
+ "biz": "Court & Brew",
+ "detail_name": "Court \\u0026 Brew",
+ "matched_name": "Court & Brew",
+ "matched_addr": "622 Main St, Hope, IN 47246",
+ "fid": "0x886b0975f2671baf:0xf935354d57b62d2a",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-17T05:08:14-0800",
+ "count": 4,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiHE2V4y7fQ2bqB0Z8ex1xJX_29fdydB1oWsBJl1Wt2dRGX_7F1NYSqwLOLiGmU9DEGUMWIlUO29usZtP4BYN0nGAeMLRR64ZPJU8o2UFXFd8OPU8GKXTlDufSuSNvymIangy9Eaw1utQT2=w900-h675-p-k-no",
+   "bytes": 190651,
+   "w": 900,
+   "h": 675,
+   "sha256": "4d496e04928e3e00",
+   "alt": "Court & Brew storefront on Main St in Hope, Indiana, with patio seating and the blade sign reading Coffee, Dirty Sodas, Hangout"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiAt_ZE6-bC_bWIlBhBzfMs3mxj84K9Rury8booKHEJrs4B9UtAprC2SHOuoBJlBd2nHpnunqFdFQXOs7-4aZ99EiQt75WPw8SudYKKNx-Y_RfuGVhqAa8561cXepC7nIHai6QIJ_xmF-Gn=w900-h675-p-k-no",
+   "bytes": 107750,
+   "w": 900,
+   "h": 675,
+   "sha256": "8c87afb4d08a9705",
+   "alt": "A Court & Brew take-away cup with the shop logo sticker on the counter"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiBWvTfw0DB8LHG0jIbx4VIxFNJ0VrCBkhba93XGwAdxEqwhtfjPJqVj4nliWQoA3aBHNb5iBz3NGNmu9oKxA2mDsirQLYWeYSRTfgvL9ym6Uh_jw166CfzZnIfrtO4P3sskX4S2zVNBTV-=w900-h675-p-k-no",
+   "bytes": 99267,
+   "w": 900,
+   "h": 675,
+   "sha256": "0bb75848bcd815bf",
+   "alt": "Two Court & Brew cups on a table \u2014 a bright turquoise dirty soda and a cream-colored drink"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whb4a2CBe4tT0hJc5N8D0sXLf3YIQnECUxUsfQrzHVRyyeIlox8C22n2IKurKTmNhala3_sFysu5R1HDZkdG_J8MOudCLkywU3iiGjtBDQ95Dvm4coWEzepG0eUHNREkBPj7K0AoZMKQXg-=w900-h675-p-k-no",
+   "bytes": 88170,
+   "w": 900,
+   "h": 675,
+   "sha256": "0260fe110e59f427",
+   "alt": "A Court & Brew cup of iced coffee with a black straw on a wood table"
+  }
+ ],
+ "photos_available_on_listing": 5
+}
